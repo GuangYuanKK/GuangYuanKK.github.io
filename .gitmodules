@@ -1,0 +1,4 @@
+[submodule "easyswitch"]
+	path = easyswitch
+	url = https://github.com/GuangYuanKK/easyswitch-project-page.git
+	branch = main
